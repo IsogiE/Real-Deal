@@ -136,7 +136,7 @@ ns.Mod.sources = {
             {encounter = 475, npc = 10997, name = "Cannon Master Willey"},
             {encounter = 476, npc = 11032, name = "Malor the Zealous"},
             {encounter = 477, npc = 10811, name = "Archivist Galford"},
-            {encounter = 478, npc = 10813, name = "Balnazzar"},
+            {encounter = 478, npc = 10812, name = "Balnazzar"},
             {encounter = 2798, npc = 11143, name = "Postmaster Malown"},
             {encounter = 482, npc = 10435, name = "Magistrate Barthilas"},
             {encounter = 479, npc = 10436, name = "Baroness Anastari"},
@@ -144,6 +144,20 @@ ns.Mod.sources = {
             {encounter = 481, npc = 10438, name = "Maleki the Pallid"},
             {encounter = 483, npc = 10439, name = "Ramstein the Gorger"},
             {encounter = 484, npc = 10440, name = "Baron Rivendare"},
+        }
+    },
+    {
+        name = "Sunken Temple",
+        instanceID = 109,
+        bosses = {
+            {encounter = 3582, npc = 8580, name = "Atal'alarion"},
+            {encounter = 3588, npc = 5721, name = "Dreamscythe"},
+            {encounter = 3587, npc = 5720, name = "Weaver", coin = false},
+            {encounter = 3583, npc = 8440, name = "Avatar of Hakkar"},
+            {encounter = 3589, npc = 5710, name = "Jammal'an the Prophet"},
+            {encounter = 3586, npc = 5719, name = "Morphaz"},
+            {encounter = 3585, npc = 5722, name = "Hazzas", coin = false},
+            {encounter = 3584, npc = 5709, name = "Shade of Eranikus"},
         }
     },
     {

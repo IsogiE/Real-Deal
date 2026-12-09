@@ -392,19 +392,21 @@ function Mod:OnEncounterEnd(_, encounterID, _, _, _, success)
     local boss = known.byEncounter[encounterID]
     if not boss or not known.instances[currentInstanceID()] then return end
     if not self:CountKill(encounterID) then return end
+    if self:IsLootedToday(encounterID) then return end
     self:Remind(encounterID, boss.npc)
 end
 
+-- Just in case for ppl with faster loot addons or smt
 function Mod:OnLootOpened()
     local pending, known = self.pending, getLookups()
     local opensPending = false
-    self.coinSlots = {}
+    self.coinSlots = self.coinSlots or {}
     for slot = 1, (publicNumber(GetNumLootItems()) or 0) do
         local npcID = npcIDFromGUID(GetLootSourceInfo(slot))
         if pending and pending.npcID and npcID == pending.npcID then opensPending = true end
         if isCoinSlot(slot) then
             local boss = npcID and known.byNPC[npcID]
-            self.coinSlots[slot] = boss and boss.encounter or nil
+            if boss then self.coinSlots[slot] = boss.encounter end
         end
     end
     if opensPending then self:Clear() end
@@ -444,6 +446,7 @@ end
 
 local EVENTS = {
     ENCOUNTER_END = "OnEncounterEnd",
+    LOOT_READY = "OnLootOpened",
     LOOT_OPENED = "OnLootOpened",
     LOOT_SLOT_CLEARED = "OnLootSlotCleared",
     LOOT_CLOSED = "OnLootClosed",
