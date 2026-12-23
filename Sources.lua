@@ -30,7 +30,7 @@ ns.Mod.sources = {
         name = "Dire Maul",
         instanceID = 429,
         bosses = {
-            {encounter = 2792, npc = 14354, name = "Pusillin", coin = false},
+            {encounter = 2792, npc = 14354, name = "Pusillin"},
             {encounter = 343, npc = 11490, name = "Zevrim Thornhoof"},
             {encounter = 344, npc = 13280, name = "Hydrospawn"},
             {encounter = 345, npc = 14327, name = "Lethtendris"},
@@ -118,10 +118,10 @@ ns.Mod.sources = {
             {encounter = 3501, npc = 261813, name = "Venomridge"},
             {encounter = 3500, npc = 261812, name = "Thunderhoof"},
             {encounter = 3507, npc = 262127, name = "Direhorn Matriarch"},
-            {encounter = 3503, npc = 261974, name = "Cinder", coin = false},
-            {encounter = 3505, npc = 262081, name = "Bolt", coin = false},
-            {encounter = 3600, npc = 272561, name = "Vitrix", coin = false},
-            {encounter = 3597, npc = 262297, name = "Snowtalon", coin = false},
+            {encounter = 3503, npc = 261974, name = "Cinder"},
+            {encounter = 3505, npc = 262081, name = "Bolt"},
+            {encounter = 3600, npc = 272561, name = "Vitrix"},
+            {encounter = 3597, npc = 262297, name = "Snowtalon"},
             {encounter = 3502, npc = 261809, name = "Nanaya"},
         }
     },
